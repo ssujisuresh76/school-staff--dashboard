@@ -109,3 +109,6 @@ Ranks students based on their overall academic performance.
 4. Run the following command:
 
 streamlit run app.py
+
+# school-staff--dashboard
+school performance
